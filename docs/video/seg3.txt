@@ -1,0 +1,1 @@
+Now the A I part. Amazon Bedrock's Nova Lite reads the lease contract — text or a photo — and fills in the dates, the address, the deposit and the monthly rent. Anything it cannot read clearly is marked, please check. The model may not invent a number: the Lambda function validates every field before it reaches the page.

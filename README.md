@@ -2,7 +2,9 @@
 
 **One move date in → every Korean moving-day errand out, sorted by its own deadline.**
 
-Live app: **https://moving-day.amplify.app** · Built for the **AWS Amplify Your Ideas** hackathon (`#AWSAmplifyCompetition`) — category `#daily-life-enhancement`.
+Live app: **https://moving-day.amplify.app** · Demo video (1:58): **https://youtu.be/WzgLzeE-Ht0** · Builder Center article: **https://builder.aws.com/project/3Nj2I3wfg5wJpcmJFRZuoZXDBJL/moving-day-one-move-in-date-in-thirty-administrative-deadlines-out-sorted**
+
+Built for the **AWS Amplify Your Ideas** hackathon (`#AWSAmplifyCompetition`) — category `#daily-life-enhancement`.
 
 ![이삿날 홈 화면](docs/screenshots/live-01-home.png)
 
@@ -73,7 +75,7 @@ $ aws agent-toolkit add-skill --skill-name aws-amplify
   Installed aws-amplify (v3) to Kiro — ~/.kiro/skills.
 ```
 
-The installed skill (`~/.claude/skills/aws-amplify/SKILL.md` + 90 reference files) drove every Amplify step: `aws amplifygen3 create --name moving-day`, `aws amplifygen3 deploy --prebuilt public`, `aws amplifygen3 deploy -e production --prebuilt public`, and `aws amplifygen3 env get -e production`. Command transcript: [`docs/evidence/agent-toolkit-install.txt`](docs/evidence/agent-toolkit-install.txt), deploy transcript: [`docs/evidence/amplify-deploy.txt`](docs/evidence/amplify-deploy.txt).
+The installed skill (`~/.claude/skills/aws-amplify/SKILL.md` + 90 reference files) drove every Amplify step: `aws amplifygen3 create --name moving-day`, `aws amplifygen3 deploy --prebuilt public`, `aws amplifygen3 deploy -e production --prebuilt public`, and `aws amplifygen3 env get -e production`. Command transcript: [`docs/evidence/agent-toolkit-install.txt`](docs/evidence/agent-toolkit-install.txt), deploy transcript: [`docs/evidence/amplify-deploy.txt`](docs/evidence/amplify-deploy.txt), terminal capture: [`docs/evidence/agent-toolkit-amplify-deploy.png`](docs/evidence/agent-toolkit-amplify-deploy.png).
 
 ---
 
@@ -94,14 +96,18 @@ lambda/
 tests/
   rules.test.cjs         12 rule-base tests (deadlines, thresholds, .ics, fallbacks)
   lambda.test.mjs        7 Lambda core tests (schema validation, citations, prompts)
-scripts/
-  deploy-lambda.sh       idempotent: IAM role + Lambda + Function URL + CORS
-  local_preview.py       local Playwright smoke test
-  live_check.py          end-to-end check of the deployed site (incl. real Bedrock calls)
 docs/
-  architecture.md        engineering notes & decisions
-  screenshots/           live app screenshots
-  evidence/              command transcripts
+  article_EN.md         the Builder Center article (also published there)
+  architecture.md       engineering notes & decisions
+  cover.png             Builder Center project cover (1200×675)
+  screenshots/          live app screenshots
+  evidence/             command transcripts, Agent Toolkit + Amplify deploy image, YouTube thumb
+  video/                moving-day-demo.mp4 (1:58, 1280×720), moving-day-demo.srt, narration script
+scripts/
+  deploy-lambda.sh      idempotent: IAM role + Lambda + Function URL + CORS
+  local_preview.py      local Playwright smoke test
+  live_check.py         end-to-end check of the deployed site (incl. real Bedrock calls)
+  record_demo.py        records the demo video against the live site
 ```
 
 ## Run locally

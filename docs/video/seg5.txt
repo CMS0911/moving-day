@@ -1,0 +1,1 @@
+The site is hosted on AWS Amplify Gen three — the free Basic plan. Extraction and questions go to a Lambda function U R L that calls Nova Lite, with least-privilege permissions. I installed the Amplify skill with the AWS Agent Toolkit, and used it to create and deploy the app. Everything is open source on GitHub, with nineteen unit tests.

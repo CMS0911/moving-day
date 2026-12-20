@@ -1,0 +1,1 @@
+Every year, more than six million people in Korea change their address. And a move is not one task — it is twenty to thirty administrative errands, each with its own deadline. I built Moving Day for the AWS Amplify Your Ideas competition: one move-in date in, and a personal deadline-ordered timeline out.

@@ -1,0 +1,25 @@
+{
+ "seg": [
+  18.59,
+  24.7,
+  18.67,
+  18.02,
+  18.86,
+  14.36
+ ],
+ "lead": 0.4,
+ "gap": 0.7,
+ "tail": 1.4,
+ "starts": [
+  0.4,
+  19.689999999999998,
+  45.089999999999996,
+  64.46,
+  83.17999999999999,
+  102.74
+ ],
+ "total": 118.5,
+ "video_created_to_ready": 1.571,
+ "content_seconds_recorded": 118.2,
+ "raw_video": "/workspace/work/moving-day/docs/video/raw/page@7e8ebdec58100b1e06653885da87d8d0.webm"
+}

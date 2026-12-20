@@ -8,3 +8,9 @@ __pycache__/
 .venv/
 .env
 .env.*
+docs/video/raw/
+docs/video/frames/
+docs/video/seg*.mp3
+docs/video/sil_*.mp3
+docs/video/narration.mp3
+docs/screenshots/local-*.png

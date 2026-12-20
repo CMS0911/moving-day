@@ -1,0 +1,1 @@
+The real surprise was the rule base. If you hand your lease contract in when you report your move-in, the local office treats that as your lease report and grants the fixed date at the same time. So code decides every deadline; the model only reads the contract, or explains the rule you ask about, and cites the rule it used.

@@ -1,0 +1,128 @@
+1
+00:00:00,400 --> 00:00:04,756
+Every year, more than six million people
+in Korea change their address.
+
+2
+00:00:04,756 --> 00:00:11,075
+And a move is not one task — it is twenty
+to thirty administrative errands, each
+with its own deadline.
+
+3
+00:00:11,075 --> 00:00:18,990
+I built Moving Day for the AWS Amplify
+Your Ideas competition: one move-in date
+in, and a personal deadline-ordered
+timeline out.
+
+4
+00:00:19,690 --> 00:00:25,439
+You enter the move-in date and housing
+type, and the app lists only what applies
+to you, sorted by deadline.
+
+5
+00:00:25,439 --> 00:00:27,036
+Move-in report: fourteen days.
+
+6
+00:00:27,036 --> 00:00:29,804
+Housing lease report: thirty days from the
+contract.
+
+7
+00:00:29,804 --> 00:00:34,009
+A fixed date on your lease, mail
+forwarding, your car, your pet's
+registration.
+
+8
+00:00:34,009 --> 00:00:40,184
+Each card shows the deadline counted from
+your date, the penalty, what to bring, and
+the official link it came from.
+
+9
+00:00:40,184 --> 00:00:44,389
+Export it to your calendar as an I C S
+file, or share the timeline with a link.
+
+10
+00:00:45,090 --> 00:00:46,084
+Now the A I part.
+
+11
+00:00:46,084 --> 00:00:54,395
+Amazon Bedrock's Nova Lite reads the lease
+contract — text or a photo — and fills in
+the dates, the address, the deposit and
+the monthly rent.
+
+12
+00:00:54,395 --> 00:00:57,673
+Anything it cannot read clearly is marked,
+please check.
+
+13
+00:00:57,673 --> 00:01:03,760
+The model may not invent a number: the
+Lambda function validates every field
+before it reaches the page.
+
+14
+00:01:04,459 --> 00:01:06,462
+The real surprise was the rule base.
+
+15
+00:01:06,462 --> 00:01:15,249
+If you hand your lease contract in when
+you report your move-in, the local office
+treats that as your lease report and
+grants the fixed date at the same time.
+
+16
+00:01:15,249 --> 00:01:22,479
+So code decides every deadline; the model
+only reads the contract, or explains the
+rule you ask about, and cites the rule it
+used.
+
+17
+00:01:23,180 --> 00:01:26,873
+The site is hosted on AWS Amplify Gen
+three — the free Basic plan.
+
+18
+00:01:26,873 --> 00:01:33,029
+Extraction and questions go to a Lambda
+function U R L that calls Nova Lite, with
+least-privilege permissions.
+
+19
+00:01:33,029 --> 00:01:38,570
+I installed the Amplify skill with the AWS
+Agent Toolkit, and used it to create and
+deploy the app.
+
+20
+00:01:38,570 --> 00:01:42,040
+Everything is open source on GitHub, with
+nineteen unit tests.
+
+21
+00:01:42,739 --> 00:01:53,440
+Cost to run: Amplify is zero dollars, and
+Bedrock measured about seven hundredths of
+a cent to read one lease, and fifteen
+hundredths of a cent per question — well
+inside the free-plan credits.
+
+22
+00:01:53,440 --> 00:01:55,991
+Try it at moving dash day dot amplify dot
+app.
+
+23
+00:01:55,991 --> 00:01:57,099
+Thanks for watching.
