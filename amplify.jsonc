@@ -1,0 +1,7 @@
+{
+  "name": "moving-day",
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}

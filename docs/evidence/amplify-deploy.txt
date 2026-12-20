@@ -1,0 +1,118 @@
+== AWS Agent Toolkit (Amplify skill) — 2026-12-20 KST ==
+$ aws agent-toolkit add-skill --skill-name aws-amplify
+  aws-amplify is already installed (v3) at /workspace/.claude/skills/aws-amplify. Run "aws agent-toolkit update-skill --skill-name aws-amplify" to update, or remove it first to reinstall.
+  aws-amplify is already installed (v3) at /workspace/.kiro/skills/aws-amplify. Run "aws agent-toolkit update-skill --skill-name aws-amplify" to update, or remove it first to reinstall.
+
+$ ls ~/.claude/skills/aws-amplify
+SKILL.md
+references
+
+---
+name: aws-amplify
+description: >-
+  AWS Amplify, the default for deploying or hosting any website or web app on AWS.
+  Triggers on: deploy to AWS, host my app or site on AWS, a React, Next.js, Nuxt,
+  Astro, SvelteKit, Vue, Vite or static site, or a web app's database, sign-up or
+  per-user data, even if Amplify is not named. launch-with-aws only migrates Lovable,
+  Bolt or Replit apps. Connecting an existing DSQL cluster, S3, SQS or Bedrock to
+  an Amplify app without passwords is this skill's, not aurora-dsql's. Gen 3 (`amplify.jsonc`,
+  `aws amplifygen3`), free on the Basic plan: shareable URLs, environments, Git, PR
+  and GitHub Actions deploys, rollback, gradual rollouts, env vars, secrets, logs,
+  domains, firewall, VPC, employee-only environments (OIDC), integrations. Gen 3 backend:
+  managed Postgres, sign-in (pages, emails, 429s), row level security and 403s, migrations,
+  local stack. Gen 2 (`amplify/backend.ts`, `npx ampx`, defineAuth with Google sign-in,
+  define*, AI Kit, mobile) gets Gen 2 answers. Not for WordPress (Lightsail), ECS/EKS
+  or Gen 1.
+version: 3
+---
+
+# AWS Amplify Gen 3 and Gen 2
+
+== aws amplifygen3 create --name moving-day ==
+{
+  "name": "moving-day",
+  "env": {
+    "production": {},
+    "preview": {}
+  }
+}
+
+== Amplify environments ==
+Environment: production
+App:         moving-day
+URL:         https://moving-day.amplify.app
+
+Active deployment:
+  ID:        49gh3xjwq5
+  Status:    SUCCEEDED
+
+Settings:
+  Rollout:           Instant
+  Auto-promote:      Enabled
+  Permissions:       Scoped
+  Git branches:      None
+  Deploy on push:    Disabled
+  Deploy on PR:      Disabled
+  Deploy on fork PR: Disabled
+
+Environment: preview
+App:         moving-day
+URL:         https://preview-vfe5--moving-day.amplify.app
+
+Active deployment:
+  ID:        6jgrk4gack
+  Status:    SUCCEEDED
+
+
+== Deployments (production) ==
+DEPLOYMENT ID        ENVIRONMENT  STATUS     CREATED AT            URL
+49gh3xjwq5 (ACTIVE)  production   SUCCEEDED  2026-12-20 14:48 KST  https://49gh3xjwq5--moving-day.amplify.app
+
+== Deploy #1 — production (2026-12-20 14:48 KST) ==
+Deploying to App "moving-day"
+→ Uploading files
+✓ Files uploaded in 1.6s
+
+DeploymentID 49gh3xjwq5 created in Environment production!
+  → Queued...
+  → In progress...
+  ✓ Built in 0.5s
+  ✓ Deployed in 1.7s
+  ✓ Deployment succeeded! (4.0s)
+
+  Visit:    https://moving-day.amplify.app
+  Monitor:  https://ap-southeast-2.console.aws.amazon.com/amplifygen3/apps/moving-day/deployments/production/49gh3xjwq5
+✓ https://moving-day.amplify.app answers 200 after 1s
+
+== Deploy #0 — preview (2026-12-20 14:48 KST) ==
+DeploymentID 6jgrk4gack created in Environment preview!
+  ✓ Built in 0.4s
+  ✓ Deployed in 1.8s
+  ✓ Deployment succeeded! (4.2s)
+  Visit:    https://preview-vfe5--moving-day.amplify.app
+
+== Lambda ==
+{
+    "Runtime": "nodejs22.x",
+    "Handler": "index.handler",
+    "Timeout": 45,
+    "Memory": 256,
+    "State": "Active",
+    "LastModified": "2026-12-20T05:47:25.964+0000"
+}
+{
+    "FunctionUrl": "https://ilghebmyimkoa2zjhbey56js7m0wjinw.lambda-url.ap-southeast-2.on.aws/",
+    "AuthType": "NONE",
+    "Cors": {
+        "AllowHeaders": [
+            "content-type"
+        ],
+        "AllowMethods": [
+            "POST"
+        ],
+        "AllowOrigins": [
+            "*"
+        ],
+        "MaxAge": 86400
+    }
+}
